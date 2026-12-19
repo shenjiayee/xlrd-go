@@ -160,14 +160,19 @@ func readWorkbookStream(data []byte, allowOverlap bool) ([]byte, error) {
 		}
 		// 某些生成器把迷你流末尾链接到了 Workbook。兼容模式仍遍历
 		// 整条链以检查循环和越界，只使用根目录声明的前缀。
-		mini, err = root.read(le.Uint32(dir[116:]), length, allowOverlap)
+		mini, err = root.read(le.Uint32(dir[116:]), 0, true)
 		if err != nil {
 			return nil, err
 		}
-		if uint64(len(mini)) < length {
-			return nil, fmt.Errorf("truncated OLE mini stream")
+		// Some writers overstate the root length. The chain still bounds
+		// the available bytes, and the Workbook chain is checked separately.
+		if len(mini) == 0 {
+			return nil, fmt.Errorf("missing OLE mini stream sectors")
 		}
-		mini = mini[:length]
+		if !allowOverlap && uint64(len(mini)-size) >= length {
+			return nil, fmt.Errorf("OLE chain exceeds stream size")
+		}
+		mini = mini[:min(uint64(len(mini)), length)]
 	}
 	// Only search the root's sibling tree, excluding embedded objects.
 	pending := []uint32{le.Uint32(dir[76:])}

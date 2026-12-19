@@ -43,6 +43,16 @@ func TestMiniStream(t *testing.T) {
 	if err != nil || !bytes.Equal(got, append(bytes.Repeat([]byte{42}, 64), "finish"...)) {
 		t.Fatalf("mini stream: %x %v", got, err)
 	}
+	le.PutUint32(dir[120:], 1024)
+	if larger, err := workbookStream(data); err != nil || !bytes.Equal(larger, got) {
+		t.Fatalf("overstated root mini stream length: %x %v", larger, err)
+	}
+	le.PutUint32(miniFat[8:], 8)
+	if _, err := workbookStream(data); err == nil {
+		t.Fatal("accepted Workbook sector outside the allocated mini stream")
+	}
+	le.PutUint32(miniFat[8:], 0)
+	le.PutUint32(dir[120:], 192)
 	le.PutUint32(miniFat, 2)
 	if _, err := workbookStream(data); err == nil {
 		t.Fatal("accepted cyclic mini chain")
