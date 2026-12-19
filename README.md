@@ -145,3 +145,9 @@ if xf, ok := sheet.StyleAt(0, 0); ok {
 `InspectFile` 和 `InspectFormat` 可识别 XLS、XLSX、XLSB、ODS 和普通 ZIP 的文件特征。排查 BIFF 文件时可使用 `CountRecords`、`Dump` 和 `HexDump`，转储内容可能包含原始数据。
 
 [移植清单](doc/porting-status.md) · [开发指南](doc/development.md)
+
+## 许可证
+
+xlrd-go 采用 [BSD 三条款许可证](LICENSE)。Python xlrd 2.0.2 中的早期代码另有许可和署名要求，详见[完整上游许可](UPSTREAM-LICENSE.txt)。
+
+This product includes software developed by David Giffin <david@giffin.org>.
