@@ -1,0 +1,182 @@
+[
+  {
+    "version": 50,
+    "tokens": "3a0100000000000000000000000000020003",
+    "text": "<<external>>!$D$3"
+  },
+  {
+    "version": 50,
+    "tokens": "3b0100000000000000000000000000010004000002",
+    "text": "<<external>>!$A$2:$C$5"
+  },
+  {
+    "version": 50,
+    "tokens": "3a0000000000000000000000000100020003",
+    "text": "'A B':'C D'!$D$3"
+  },
+  {
+    "version": 50,
+    "tokens": "3afeff0000000000000000ffffffff020003",
+    "text": "'internal; deleted sheet'!$D$3"
+  },
+  {
+    "version": 50,
+    "tokens": "39010000000000000000000100000000000000000000000000",
+    "text": "<<Name #0 in external(?) file #1>>"
+  },
+  {
+    "version": 50,
+    "tokens": "39ffff00000000000000000200000000000000000000000000",
+    "text": "<<Name #1 in external(?) file #-1>>"
+  },
+  {
+    "version": 70,
+    "tokens": "3a0100000000000000000000000000020003",
+    "text": "<<external>>!$D$3"
+  },
+  {
+    "version": 70,
+    "tokens": "3b0100000000000000000000000000010004000002",
+    "text": "<<external>>!$A$2:$C$5"
+  },
+  {
+    "version": 70,
+    "tokens": "3a0000000000000000000000000100020003",
+    "text": "'A B':'C D'!$D$3"
+  },
+  {
+    "version": 70,
+    "tokens": "3afeff0000000000000000ffffffff020003",
+    "text": "'internal; deleted sheet'!$D$3"
+  },
+  {
+    "version": 70,
+    "tokens": "39010000000000000000000100000000000000000000000000",
+    "text": "<<Name #0 in external(?) file #1>>"
+  },
+  {
+    "version": 70,
+    "tokens": "39ffff00000000000000000200000000000000000000000000",
+    "text": "<<Name #1 in external(?) file #-1>>"
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "17020031301701003209",
+    "text": "\"10\"<\"2\"",
+    "value": true,
+    "error": false
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "170100311e01000b",
+    "text": "\"1\"=1.0",
+    "value": false,
+    "error": false
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1d011e010003",
+    "text": "TRUE+1.0",
+    "value": null,
+    "error": false
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1c07",
+    "text": "\"#DIV/0!\"",
+    "value": 7,
+    "error": true
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1e02001e0300051e07000b",
+    "text": "2.0*3.0=7.0",
+    "value": false,
+    "error": false
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1d001e070022020100",
+    "text": "IF(FALSE,7.0)",
+    "value": false,
+    "error": false
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1e02001e01001622036400",
+    "text": "CHOOSE(2.0,1.0,)",
+    "value": 0,
+    "error": false
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1703002032201e030005",
+    "text": "\" 2 \"*3.0",
+    "value": 6.0,
+    "error": false
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1d011c071e010022030100",
+    "text": "IF(TRUE,\"#DIV/0!\",1.0)",
+    "value": 7,
+    "error": true
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1e01001e0200031e030005",
+    "text": "(1.0+2.0)*3.0",
+    "value": 9.0,
+    "error": false
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1ff168e388b5f8e43e",
+    "text": "1e-05",
+    "value": 1e-05,
+    "error": false
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1f2d431cebe2361a3f",
+    "text": "0.0001",
+    "value": 0.0001,
+    "error": false
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1f0000000080842e41",
+    "text": "1000000.0",
+    "value": 1000000.0,
+    "error": false
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1f00003426f56b0c43",
+    "text": "1000000000000000.0",
+    "value": 1000000000000000.0,
+    "error": false
+  },
+  {
+    "version": 80,
+    "named": true,
+    "tokens": "1f0080e03779c34143",
+    "text": "1e+16",
+    "value": 1e+16,
+    "error": false
+  }
+]
